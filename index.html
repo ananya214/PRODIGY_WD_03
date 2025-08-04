@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PawPaw Tactics 🐾</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka&family=Baloo+2&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="title">
+        PawPaw Tactics <br />
+        🐱 vs 🐶
+      </h1>
+      <button id="themeToggle" class="theme-btn">🌙 Dark Mode</button>
+
+      <p id="statusText" class="status"></p>
+      <p id="modeStatus" class="status"></p>
+
+      <div class="mode-select">
+        <!-- Buttons -->
+        <button id="vsPlayer" class="mode-btn">Player vs Player</button>
+        <button id="vsAI" class="mode-btn">Player vs Bot</button>
+        <button id="restartBtn" class="restart-btn">🔁 Restart</button>
+      </div>
+
+      <div class="board" id="gameBoard">
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
